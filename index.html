@@ -6,21 +6,28 @@
     <meta name="keywords" content="card" />
     <meta name="author" content="Richard Huynh" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title># Card</title>
+    <title>Name Card</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
   </head>
   <body>
-    <div class="page" id="page1">
-      <img src="john-doe.webp" alt="Image of John Doe" />
-    </div>
+    <div class="container">
+      <div class="card">
+        <div class="page" id="page1">
+          <img src="john-doe.webp" alt="Image of John Doe" />
+        </div>
 
-    <div class="page" id="page2">
-      <h2>Name: John Doe</h2>
-      <h3>Designation: Designer</h3>
-      <p>temp text</p>
-    </div>
+        <div class="page" id="page2">
+          <h2>Name: John Doe</h2>
+          <h3>Designation: Designer</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+        </div>
+      </div>
 
-    <button id="flip-card">Flip the Card</button>
+      <button id="flip-card">Flip the Card</button>
+    </div>
   </body>
 </html>
